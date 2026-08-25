@@ -1,6 +1,8 @@
+
+
 # Ticketify website
 
-Ticketify is a ticket selling platform that sells tickets for this three sports:
+Ticketify is a ticket selling platform that sells tickets for these three sports:
 
 - Football
 - Volleyball
